@@ -8,3 +8,4 @@ Apprentissage de l'électronique embarquée avec Arduino (C++) : circuits, capte
 | 02 | [Allumer une LED avec un bouton](02-bouton-led/) | Entrées numériques, résistance de pull-down, `if` / `else` |
 | 03 | [Régler un clignotement avec un potentiomètre](03-potentiometre/) | Entrées analogiques, `analogRead`, variables, moniteur série |
 | 04 | [Régler la luminosité d'une LED (PWM)](04-pwm-luminosite/) | PWM, rapport cyclique, `analogWrite` |
+| 05 | [Veilleuse automatique](05-veilleuse/) | Diviseur de tension, photorésistance, seuil |
